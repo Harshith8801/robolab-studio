@@ -58,6 +58,6 @@ Plain HTML, CSS and JavaScript in a single file. Three.js (MIT licence) is bundl
 
 ## Team
 
-[Name 1], [Name 2], [Name 3] · [Department], [College] · Guide: [Guide name]
+Harshith Yeerakar – B.Tech CSE (AI & ML), KG Reddy College of Engineering and Technology,
 
 Built with AI-assisted development (Claude, by Anthropic) for code generation and testing.
